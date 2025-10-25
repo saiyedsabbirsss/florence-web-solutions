@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Florence Web Solutions — Web & Mobile Development</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta name="description" content="Florence Web Solutions — Custom web & mobile applications using .NET, Angular, and Microsoft technologies. Founded by Sabbir Saiyed." />
+</head>
+<body class="antialiased bg-white text-gray-800">
+
+  <!-- NAV -->
+  <header class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-sm border-b border-gray-100 z-40">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="rounded-md px-3 py-1 bg-blue-50">
+          <span class="text-sky-600 font-semibold">Florence</span>
+          <span class="text-gray-500"> Web Solutions</span>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center space-x-6 text-sm">
+        <a href="#home" class="hover:text-sky-600">Home</a>
+        <a href="#about" class="hover:text-sky-600">About</a>
+        <a href="#services" class="hover:text-sky-600">Services</a>
+        <a href="#tech" class="hover:text-sky-600">Tech Stack</a>
+        <a href="#team" class="hover:text-sky-600">Team</a>
+        <a href="#contact" class="text-white bg-sky-600 hover:bg-sky-700 px-4 py-2 rounded-full">Contact</a>
+      </nav>
+
+      <!-- mobile menu button -->
+      <div class="md:hidden">
+        <button id="mobileBtn" class="p-2 rounded-md border border-gray-200">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile nav -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-gray-100">
+      <div class="px-6 py-4 flex flex-col space-y-2 text-sm">
+        <a href="#home" class="block">Home</a>
+        <a href="#about" class="block">About</a>
+        <a href="#services" class="block">Services</a>
+        <a href="#tech" class="block">Tech Stack</a>
+        <a href="#team" class="block">Team</a>
+        <a href="#contact" class="block text-sky-600">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="pt-28">
+    <section id="home" class="relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
+            Web & Mobile Development That Empowers Your Business
+          </h1>
+          <p class="mt-6 text-lg text-gray-600 max-w-xl">
+            Florence Web Solutions builds secure, scalable, and high-performance applications using modern Microsoft technologies — .NET Core and Angular. We combine technical excellence with clear communication and a delivery-focused mindset.
+          </p>
+
+          <div class="mt-8 flex items-center gap-4">
+            <a href="#services" class="inline-flex items-center gap-2 text-sky-600 border border-sky-100 px-4 py-2 rounded-md">
+              Our Services
+            </a>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-4 text-sm text-gray-500">
+            <div class="flex items-center gap-2 bg-gray-50 border px-3 py-2 rounded">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4" /></svg>
+              <span>8+ years in Microsoft stack</span>
+            </div>
+            <div class="flex items-center gap-2 bg-gray-50 border px-3 py-2 rounded">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M3 12h18M3 17h18"/></svg>
+              <span>.NET • Angular •  Blazor •  Azure • SQL Server</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-first md:order-last">
+          <div class="rounded-2xl overflow-hidden shadow-xl">
+            <img alt="developer working" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" class="w-full h-72 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-gray-50 py-16">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold text-gray-900">About Florence Web Solutions</h2>
+        <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+          We are a focused software consultancy delivering custom web and mobile applications to global clients. 
+          Our goal is to build efficient and maintainable software that meets real business needs using .NET and Angular.
+        </p>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-lg border">
+            <h4 class="font-semibold text-gray-900">Client-focused</h4>
+            <p class="mt-2 text-sm text-gray-600">We prioritize clear communication and delivery aligned with your business goals.</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg border">
+            <h4 class="font-semibold text-gray-900">Modern & Reliable</h4>
+            <p class="mt-2 text-sm text-gray-600">Using proven Microsoft technologies for scalability, security, and performance.</p>
+          </div>
+          <div class="bg-white p-6 rounded-lg border">
+            <h4 class="font-semibold text-gray-900">Transparent process</h4>
+            <p class="mt-2 text-sm text-gray-600">Regular updates, milestone-driven development, and clear scope control.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- SERVICES -->
+<section id="services" class="py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-2xl font-bold text-gray-900 text-center">Our Services</h3>
+    <p class="text-center text-gray-600 mt-2 max-w-2xl mx-auto">
+      From idea to deployment — we build digital solutions that drive your business growth.
+    </p>
+
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <!-- Web App -->
+      <div class="p-6 bg-white rounded-xl border hover:shadow-lg transition">
+        <div class="flex items-center gap-3">
+          <i data-lucide="monitor" class="w-8 h-8 text-sky-600"></i>
+          <h4 class="font-semibold">Web Application Development</h4>
+        </div>
+        <p class="mt-3 text-gray-600 text-sm">
+          Modern, secure, and scalable web applications built using .NET Core and Angular. Designed to meet business goals efficiently.
+        </p>
+      </div>
+
+      <!-- Mobile App -->
+      <div class="p-6 bg-white rounded-xl border hover:shadow-lg transition">
+        <div class="flex items-center gap-3">
+          <i data-lucide="smartphone" class="w-8 h-8 text-sky-600"></i>
+          <h4 class="font-semibold">Mobile Application Development</h4>
+        </div>
+        <p class="mt-3 text-gray-600 text-sm">
+          Cross-platform mobile apps with responsive layouts and smooth performance for Android and iOS.
+        </p>
+      </div>
+
+      <!-- UI/UX -->
+      <div class="p-6 bg-white rounded-xl border hover:shadow-lg transition">
+        <div class="flex items-center gap-3">
+          <i data-lucide="palette" class="w-8 h-8 text-sky-600"></i>
+          <h4 class="font-semibold">UI / UX Design</h4>
+        </div>
+        <p class="mt-3 text-gray-600 text-sm">
+          We design clean, intuitive, and user-friendly interfaces that enhance user experience and engagement.
+        </p>
+      </div>
+
+      <!-- Database -->
+      <div class="p-6 bg-white rounded-xl border hover:shadow-lg transition">
+        <div class="flex items-center gap-3">
+          <i data-lucide="database" class="w-8 h-8 text-sky-600"></i>
+          <h4 class="font-semibold">Database Design & Integration</h4>
+        </div>
+        <p class="mt-3 text-gray-600 text-sm">
+          Robust SQL Server architectures ensuring data integrity, performance, and scalability.
+        </p>
+      </div>
+
+      <!-- Cloud -->
+      <div class="p-6 bg-white rounded-xl border hover:shadow-lg transition">
+        <div class="flex items-center gap-3">
+          <i data-lucide="cloud" class="w-8 h-8 text-sky-600"></i>
+          <h4 class="font-semibold">Cloud & Deployment</h4>
+        </div>
+        <p class="mt-3 text-gray-600 text-sm">
+          Azure-based hosting, CI/CD pipelines, and DevOps solutions for smooth deployment and maintenance.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+    <!-- TECH STACK -->
+    <section id="tech" class="bg-gray-50 py-16">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h3 class="text-2xl font-bold text-gray-900">Tech Stack</h3>
+        <p class="text-gray-600 mt-2">Built with industry-leading tools and frameworks.</p>
+
+        <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 items-center justify-items-center">
+          <img src="https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.png" alt=".NET" class="h-12 object-contain">
+          <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="Angular" class="h-12 object-contain">
+          <img src="https://images.seeklogo.com/logo-png/29/1/microsoft-sql-server-logo-png_seeklogo-298266.png" alt="SQL Server" class="h-12 object-contain">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg" alt="Azure" class="h-12 object-contain">
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="bg-white py-16">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h3 class="text-2xl font-bold text-gray-900">Our Team</h3>
+        <p class="text-gray-600 mt-2">A focused team dedicated to delivering quality software solutions.</p>
+
+        <div class="mt-8 grid sm:grid-cols-2 gap-6">
+          <div class="bg-gray-50 rounded-lg p-6 border flex items-center gap-4">
+            <div class="w-16 h-16 rounded-full bg-sky-50 flex items-center justify-center text-sky-600 font-bold">SS</div>
+            <div>
+              <div class="font-semibold">Sabbir Saiyed</div>
+              <div class="text-sm text-gray-600">Technical Lead — .NET /  Blazor / Angular / SQL Server / Azure</div>
+              <div class="mt-2 text-sm"><a href="mailto:saiyedsabbir.sss@gmail.com" class="text-sky-600">saiyedsabbir.sss@gmail.com</a></div>
+            </div>
+          </div>
+
+          <div class="bg-gray-50 rounded-lg p-6 border flex items-center gap-4">
+            <div class="w-16 h-16 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 font-semibold">MS</div>
+            <div>
+              <div class="font-semibold">Mohnish Saiyed</div>
+              <div class="text-sm text-gray-600">Business Development Partner — Client Relations & Communication</div>
+<div class="mt-2 text-sm"><a href="mailto:mohnish.saiyed3027@gmail.com" class="text-sky-600">mohnish.saiyed3027@gmail.com</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="bg-gray-50 py-16">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <h3 class="text-2xl font-bold text-gray-900">Contact Us</h3>
+        <p class="text-gray-600 mt-2">We’d love to hear from you.</p>
+
+        <div class="mt-8 space-y-3 text-lg">
+          <p>Email: <a href="mailto:saiyedsabbir.sss@gmail.com" class="text-sky-600">saiyedsabbir.sss@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/sabbir-saiyed-936a0774" target="_blank" class="text-sky-600">linkedin.com/in/sabbir-saiyed</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gray-100 py-6 mt-12">
+    <div class="max-w-6xl mx-auto px-6 text-center text-sm text-gray-500">
+      © <span id="year"></span> Florence Web Solutions — Your trusted software partner.
+    </div>
+  </footer>
+
+  <script>
+    const mobileBtn = document.getElementById('mobileBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    lucide.createIcons();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
